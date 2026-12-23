@@ -3,7 +3,6 @@
 import path from "node:path";
 import { readFile } from "node:fs/promises";
 
-// Simboli con significato speciale in un contesto HTML.
 const htmlEntities: ReadonlyMap<string, string> = new Map([
   ["&", "&amp;"],
   ["<", "&lt;"],

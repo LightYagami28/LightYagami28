@@ -10,9 +10,6 @@ import { check, escapeHtml, run, safePath } from "../src/seo-check.ts";
 import { main, start } from "../src/cli.ts";
 import build from "../src/build.ts";
 
-// Le fixture sono file letterali nel repo: nessun percorso deriva da input
-// Dell'utente o da directory temporanee.
-
 const zero: number = 0;
 const one: number = 1;
 

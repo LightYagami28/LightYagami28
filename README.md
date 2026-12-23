@@ -1,8 +1,6 @@
 # Light Yagami
 
-![CI standard (prova)](https://github.com/LightYagami28/LightYagami28/actions/workflows/ci-standard-prova.yml/badge.svg)
-![Licenza](https://img.shields.io/badge/licenza-proprietaria-red)
-![Stars](https://img.shields.io/github/stars/LightYagami28/LightYagami28)
+![Linguaggio](https://img.shields.io/badge/Linguaggio-TypeScript-3178C6?logo=typescript&logoColor=white) ![Licenza](https://img.shields.io/badge/Licenza-Proprietaria-red) ![CI](https://img.shields.io/github/actions/workflow/status/LightYagami28/LightYagami28/ci-standard-prova.yml?branch=main&label=CI) ![Stelle](https://img.shields.io/github/stars/LightYagami28/LightYagami28)
 
 Sviluppatore italiano. Costruisco bot, strumenti di automazione e utility
 di sicurezza, e rimetto in sesto codice datato mantenendolo aggiornato.

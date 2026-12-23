@@ -1,7 +1,7 @@
 # Light Yagami
 
-![CI](https://github.com/LightYagami28/LightYagami28/actions/workflows/ci-standard-prova.yml/badge.svg)
-![License](https://img.shields.io/github/license/LightYagami28/LightYagami28)
+![CI standard (prova)](https://github.com/LightYagami28/LightYagami28/actions/workflows/ci-standard-prova.yml/badge.svg)
+![Licenza](https://img.shields.io/badge/licenza-proprietaria-red)
 ![Stars](https://img.shields.io/github/stars/LightYagami28/LightYagami28)
 
 Sviluppatore italiano. Costruisco bot, strumenti di automazione e utility
@@ -60,6 +60,11 @@ GitHub Actions.
 ## Contatti
 
 Per collaborazioni apri una issue o una discussione sui repository GitHub.
+
+## Sicurezza e contributi
+
+- Segnalazioni di sicurezza: [SECURITY.md](SECURITY.md), mai issue pubbliche.
+- Contributi: [CONTRIBUTING.md](CONTRIBUTING.md) e [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## Licenza
 

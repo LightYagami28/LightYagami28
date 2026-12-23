@@ -2,10 +2,13 @@
 
 ```text
 .github/workflows/  ci-standard.yml, codeql-standard.yml (workflow_call)
-                    ci-standard-prova.yml, semgrep.yml, sonarcloud.yml
+                    ci-standard-prova.yml, semgrep.yml, sonarcloud.yml,
+                    label-sync.yml, labeler.yml
 .github/dependabot.yml
 ci-standard/        README.md, modelli/ (da copiare), esempio/ (progetto Node di prova)
-docs/               ci-riusabile.md (guida), index.html, WelcomeGuard/ (pagine statiche)
+docs/               README.md, ci-riusabile.md (guida), codacy-review.md,
+                    index.html, stile.css, favicon.svg, adr/,
+                    WelcomeGuard/ (pagine statiche)
 ```
 
 ## Flusso
@@ -20,4 +23,6 @@ abilitato. `codeql-standard.yml` è separato perché richiede `security-events:
 write`.
 `ci-standard-prova.yml` richiama entrambi in locale su `ci-standard/esempio`.
 
-Maggiori dettagli in [SPEC.md](SPEC.md).
+Maggiori dettagli in [SPEC.md](SPEC.md), nella guida
+[docs/ci-riusabile.md](docs/ci-riusabile.md) e nel
+[README della libreria CI](ci-standard/README.md).
